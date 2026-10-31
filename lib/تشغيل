@@ -1,0 +1,12 @@
+flutter run -d web-server --web-port 5173
+
+http://127.0.0.1:
+
+
+IconData get local_florist_outlined
+
+Type: IconData
+
+Declared in Icons in package:/src/material/icons.dart.
+
+material icon named "local florist" (outlined).
